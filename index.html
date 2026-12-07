@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbie Movie Selector</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- web page title  -->
+    <div class="container">
+        <header>
+            <h1>Barbie Movie Selector</h1>
+            <p class="subtitle">Find the perfect Barbie movie for your movie night!</p>
+        </header>
+
+    <!-- Dropdown 1: Left section: user controls -->
+        <main class="content-wrapper">
+            <section class="controls-panel">
+                <div class="form-group">
+                    <label for="mood-select">How are you feeling?</label>
+                    <select id="mood-select">
+                        <option value="Happy">Happy</option>
+                        <option value="Nostalgic">Nostalgic</option>
+                        <option value="Adventurous">Adventurous</option>
+                        <option value="Magical">Magical</option>
+                    </select>
+                </div>
+
+    <!-- Dropdown 2: user genre selection --> 
+                <div class="form-group">
+                    <label for="genre-select">Choose a genre!</label>
+                    <select id="genre-select">
+                        <option value="Musical">Musical</option>
+                        <option value="Fantasy">Fantasy</option>
+                        <option value="Adventure">Adventure</option>
+                        <option value="Romance">Romance</option>
+
+                    </select>
+                </div>
+
+    <!-- user runtime preference -->
+                <div class="form-group">
+                    <label>How long should it be?</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="runtime" value="under90" checked> Under 90 min</label>
+                        <label><input type="radio" name="runtime" value="90-120"> 90–120 min</label>
+                        <label><input type="radio" name="runtime" value="2+"> 2+ hours</label>
+                    </div>
+                </div>
+                
+    <!-- user can add notes or other preferences -->
+                <div class="form-group">
+                    <label for="user-note"> Additional Notes:</label>
+                    <input type="text" id="user-note" placeholder="e.g. Watching with friends...">
+                </div>
+
+    <!--Buttons -->
+                <div class="button-group">
+                    <button id="find-btn" class="btn primary-btn">Find movie!</button>
+                    <button id="reset-btn" class="btn secondary-btn">Try again</button>
+                </div>
+            </section>
+
+    <!-- Right Section: Movie Result Display -->
+            <section class="result-panel">
+                <h2>Your Barbie Movie!!!</h2>
+                <div id="movie-card" class="movie-card">
+                    <div class="image-container">
+                        <img id="movie-img" src="[suspicious link removed]" alt="Barbie Movie Cover">
+                    </div>
+                    <h3 id="movie-title">(Example): The Princess and the Pauper</h3>
+                    <p id="movie-desc">Select your preferences and click "Find movie!" to generate a recommendation.</p>
+                    <p id="note-display" class="note-text"></p>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
